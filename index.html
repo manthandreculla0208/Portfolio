@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manthan Sharma | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Manthan Sharma</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav id="nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Manthan Sharma</h1>
+        <p class="tagline">First-Year B.Tech Student &middot; CSE (Artificial Intelligence)</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About Me</h2>
+        <p>
+          I am a first-year engineering student pursuing Computer Science and
+          Engineering with a specialisation in Artificial Intelligence. I enjoy
+          building websites, learning how machines can learn from data, and
+          solving problems through code.
+        </p>
+        <div id="moreInfo" class="more-info" hidden>
+          <p>
+            Outside the classroom I like exploring new technologies, taking part
+            in coding clubs and hackathons, and working on small projects with
+            friends. My goal is to grow into an AI engineer who builds useful,
+            real-world software.
+          </p>
+        </div>
+        <button id="toggleInfo" class="btn btn-outline" aria-expanded="false" aria-controls="moreInfo">Read More</button>
+      </div>
+    </section>
+
+    <section id="education" class="section alt">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="timeline">
+          <article class="card">
+            <span class="year">2025 &ndash; Present</span>
+            <h3>B.Tech in CSE (Artificial Intelligence)</h3>
+            <p>Your University Name &mdash; First Year</p>
+          </article>
+          <article class="card">
+            <span class="year">2023 &ndash; 2025</span>
+            <h3>Higher Secondary (Class XII)</h3>
+            <p>Your School Name &mdash; Science (PCM), 88%</p>
+          </article>
+          <article class="card">
+            <span class="year">2023</span>
+            <h3>Secondary School (Class X)</h3>
+            <p>Your School Name &mdash; 90%</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-grid">
+          <li><span>HTML5</span><div class="bar"><div style="width:85%"></div></div></li>
+          <li><span>CSS3</span><div class="bar"><div style="width:80%"></div></div></li>
+          <li><span>JavaScript</span><div class="bar"><div style="width:65%"></div></div></li>
+          <li><span>Python</span><div class="bar"><div style="width:75%"></div></div></li>
+          <li><span>C Programming</span><div class="bar"><div style="width:70%"></div></div></li>
+          <li><span>Git &amp; GitHub</span><div class="bar"><div style="width:60%"></div></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="card project">
+            <h3>Personal Portfolio</h3>
+            <p>A responsive portfolio website built with HTML, CSS and JavaScript to showcase my skills and work.</p>
+            <p class="tags">HTML &bull; CSS &bull; JavaScript</p>
+          </article>
+          <article class="card project">
+            <h3>Student Marks Predictor</h3>
+            <p>A beginner machine-learning model in Python that predicts exam scores from study hours.</p>
+            <p class="tags">Python &bull; Machine Learning</p>
+          </article>
+          <article class="card project">
+            <h3>To-Do List App</h3>
+            <p>A task manager to add, complete and delete tasks, with data saved in the browser.</p>
+            <p class="tags">JavaScript &bull; LocalStorage</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Contact Me</h2>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+            <small class="error" id="nameError"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <small class="error" id="emailError"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+            <small class="error" id="messageError"></small>
+          </div>
+          <button type="submit" class="btn">Submit</button>
+          <p id="formSuccess" class="success" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Manthan Sharma. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
